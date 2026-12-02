@@ -1,0 +1,5 @@
+build/
+httpd
+bench/loadgen
+*.log
+bench/results/

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Солнечная система</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="sun" aria-hidden="true"></div>
+    <h1>Солнечная система</h1>
+    <p class="lead">Восемь планет, одна звезда и 4,6 миллиарда лет истории.</p>
+    <nav>
+      <a href="#planets">Планеты</a>
+      <a href="#facts">Факты</a>
+      <a href="#about">О сервере</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="planets">
+      <h2>Планеты</h2>
+      <div class="grid">
+        <article class="card"><span class="dot mercury"></span><h3>Меркурий</h3>
+          <p>Самая маленькая и ближайшая к Солнцу планета. Год длится 88 земных суток.</p></article>
+        <article class="card"><span class="dot venus"></span><h3>Венера</h3>
+          <p>Самая горячая планета: плотная атмосфера из CO<sub>2</sub> разогревает поверхность до 465 °C.</p></article>
+        <article class="card"><span class="dot earth"></span><h3>Земля</h3>
+          <p>Единственная известная планета с жидкой водой на поверхности и жизнью.</p></article>
+        <article class="card"><span class="dot mars"></span><h3>Марс</h3>
+          <p>Красная планета с самым высоким вулканом Солнечной системы — горой Олимп.</p></article>
+        <article class="card"><span class="dot jupiter"></span><h3>Юпитер</h3>
+          <p>Газовый гигант, масса которого в 2,5 раза больше массы всех остальных планет вместе.</p></article>
+        <article class="card"><span class="dot saturn"></span><h3>Сатурн</h3>
+          <p>Знаменит системой колец из льда и камней; его средняя плотность меньше плотности воды.</p></article>
+        <article class="card"><span class="dot uranus"></span><h3>Уран</h3>
+          <p>Ледяной гигант, вращающийся «лёжа на боку» — ось наклонена на 98°.</p></article>
+        <article class="card"><span class="dot neptune"></span><h3>Нептун</h3>
+          <p>Самая далёкая планета; ветры в его атмосфере достигают 2100 км/ч.</p></article>
+      </div>
+    </section>
+
+    <section id="facts">
+      <h2>Сравнение</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Планета</th><th>Расстояние, а.е.</th><th>Диаметр, км</th><th>Спутники</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Меркурий</td><td>0,39</td><td>4 879</td><td>0</td></tr>
+            <tr><td>Венера</td><td>0,72</td><td>12 104</td><td>0</td></tr>
+            <tr><td>Земля</td><td>1,00</td><td>12 742</td><td>1</td></tr>
+            <tr><td>Марс</td><td>1,52</td><td>6 779</td><td>2</td></tr>
+            <tr><td>Юпитер</td><td>5,20</td><td>139 820</td><td>95</td></tr>
+            <tr><td>Сатурн</td><td>9,58</td><td>116 460</td><td>146</td></tr>
+            <tr><td>Уран</td><td>19,2</td><td>50 724</td><td>28</td></tr>
+            <tr><td>Нептун</td><td>30,1</td><td>49 244</td><td>16</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>О сервере</h2>
+      <p>Эту страницу отдал сервер статического содержимого на языке C,
+         архитектура <strong>prefork + pselect()</strong>: главный процесс заранее
+         порождает рабочие процессы, и каждый из них обслуживает множество
+         соединений одновременно.</p>
+    </section>
+  </main>
+
+  <footer>pselect-httpd · курсовая работа</footer>
+</body>
+</html>
